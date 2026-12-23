@@ -4,7 +4,7 @@
 
 I build data analysis and machine learning projects, from exploratory analysis and dashboards to models served through APIs. I'm open to Data Analyst and BI roles.
 
-[LinkedIn](https://www.linkedin.com/in/mohdzaid-analyst/)
+[Portfolio](https://mohdzaid.me) | [LinkedIn](https://www.linkedin.com/in/mohdzaid-analyst/)
 
 ## Skills
 
