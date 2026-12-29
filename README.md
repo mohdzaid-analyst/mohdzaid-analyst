@@ -1,8 +1,8 @@
 # Hi, I'm Mohd Zaid
 
-**Data Analyst | Python, SQL, Power BI | BSc Data Science student | Kolkata, India**
+**Data Analyst in Kolkata, India | SQL, Python, Power BI | BSc Data Science student at iLEAD College**
 
-I build data analysis and machine learning projects, from exploratory analysis and dashboards to models served through APIs. I'm open to Data Analyst and BI roles.
+I build data analysis and machine learning projects, from SQL case studies and Power BI dashboards to forecasting models served through APIs. I'm open to Data Analyst, Business Intelligence and Data Analyst Intern roles in Kolkata and remote.
 
 [Portfolio](https://mohdzaid.me) | [LinkedIn](https://www.linkedin.com/in/mohdzaid-analyst/)
 
